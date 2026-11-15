@@ -12,7 +12,7 @@ My work at **[Navisense](https://www.navisense.de/)** brings together maritime d
 - **[Navisense](https://www.navisense.de/)** — maritime intelligence, AIS receivers, and real-time IoT telemetry.
 - **[PortTracker blog](https://blog.porttracker.co/)** — maritime technology and project updates.
 
-My maritime background also includes [Searoutes](https://searoutes.com/), [TrustedDocks](https://trusteddocks.com/), and [Vesseltracker](https://www.vesseltracker.com/).
+My maritime background also includes [Searoutes](https://searoutes.com/) and [Vesseltracker](https://www.vesseltracker.com/).
 
 ## Projects on GitHub
 
