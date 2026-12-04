@@ -2,7 +2,7 @@
 
 **Maritime technology · AIS vessel tracking · IoT · Sports software**
 
-Based in Hamburg, Germany. I work on tools that turn live data into something useful—from vessel tracking and port operations to scoreboards and match-day broadcasting.
+Based in Hamburg, Germany. I work on tools that turn live data into something useful—from vessel tracking and port operations to scoreboards, sports cameras and match-day broadcasting.
 
 ## Maritime technology
 
@@ -19,13 +19,14 @@ My maritime background also includes [Searoutes](https://searoutes.com/) and [Ve
 | Project | What it's for |
 | --- | --- |
 | **[Score67](https://github.com/bullemer/score67-de)** | Live football, basketball, and tennis scoreboards with phone controls, spectator chat, OBS overlays, and ESP32 LED displays. **[Try it live →](https://score67.de/)** |
-| **[Matchday Control Center](https://github.com/bullemer/matchday-control-center)** | Pitch-side football broadcasting with multiple cameras, RTMP ingest, scoreboard overlays, and YouTube Live output. |
+| **[Matchday Control Center](https://github.com/bullemer/matchday-control-center)** | Sideline live production for grassroots football on a Linux laptop: six cameras over SRT or RTMP (phones, XbotGo Chameleon and Falcon), seamless switching, scoreboard overlay, replays, recording, and streaming to YouTube, Facebook and Twitch at the same time. An XbotGo Falcon connects directly, without a phone. |
+| **[Chamelcon](https://github.com/bullemer/chamelcon)** | Unofficial Android app for live streaming with XbotGo cameras: the Chameleon gimbal tracks while the phone streams, or the Falcon films and the phone forwards its picture to YouTube, Facebook, Twitch or your own server (SRT, RTMP), with optional recording to your own cloud storage. **[Download the APK →](https://github.com/bullemer/chamelcon/releases/latest)** |
 | **[Heizungstrainer](https://github.com/bullemer/heizungstrainer)** | A Flutter project for heating optimization, monitoring, and fail-safe control with Danfoss ECL 310 and Brunata. |
 | **[PerfectSwish AI](https://github.com/bullemer/perfectswish-ai)** | An Android-first prototype exploring on-device computer vision for basketball shot analysis. |
 
 ## Technologies
 
-Flutter / Dart · Python / FastAPI · PostgreSQL · ESP32 · AIS / SDR · MQTT · WebSockets · OBS / RTMP
+Flutter / Dart · Kotlin / Android · Python / FastAPI · PostgreSQL · ESP32 · AIS / SDR · MQTT · WebSockets · FFmpeg · SRT / RTMP · OBS
 
 ## Connect
 
